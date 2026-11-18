@@ -3,11 +3,11 @@
 cask "tessera" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.0"
-  sha256 arm:   "c50f2de58af85c50546074f5cfd39cfab4c4c5149cab5da78d45922c68714330",
-         intel: "b63dca4cc99cd9dc8d1441135fc8a1160a1d301f7992516cfde90a5f8804a47e"
+  version "0.2.2"
+  sha256 arm:   "44c38ec5dbf330761c484410214d0c1a9499272c9021a864ad69f5ac38435da0",
+         intel: "5fd8def66af2284be1b8127e2a41f836fd6f9fabaee679dae0520a9157f21665"
 
-  url "https://github.com/benwbooth/tessera/releases/download/v0.1.0/Tessera-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/benwbooth/tessera/releases/download/v0.2.2/Tessera-#{version}-macos-#{arch}.dmg"
   name "Tessera"
   desc "A terminal in the spirit of iTerm2"
   homepage "https://github.com/benwbooth/tessera"
